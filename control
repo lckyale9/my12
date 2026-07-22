@@ -1,0 +1,9 @@
+Package: com.myvcam.tweak
+Name: MyVCam
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Virtual Camera tweak - select video, flip, play/pause.
+Maintainer: YourName
+Author: YourName
+Section: Tweaks
